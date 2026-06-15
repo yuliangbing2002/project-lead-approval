@@ -1,0 +1,14 @@
+{
+  "name": "project-lead-approval",
+  "version": "1.0.0",
+  "description": "CRM 项目线索审批自动化脚本",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "playwright": "^1.52.0"
+  }
+}
